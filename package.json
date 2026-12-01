@@ -1,7 +1,7 @@
 {
   "name": "autogit-sync",
   "displayName": "AutoGit Sync",
-  "description": "Auto-syncs error-free code to GitHub on Ctrl+S",
+ "description": "Auto-syncs error-free code to GitHub on Ctrl+S with AI commit messages and Git LFS folder push.",
   "version": "0.0.5",
   "engines": {
     "vscode": "^1.146.0"
